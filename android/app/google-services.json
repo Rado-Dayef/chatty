@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "543948426184",
+    "project_id": "chatty-0",
+    "storage_bucket": "chatty-0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543948426184:android:4fda11c199c23c0878cefd",
+        "android_client_info": {
+          "package_name": "com.example.chatty"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVv7goUltxJnR0hT7HZ_Ag1ofq-RsRkPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
